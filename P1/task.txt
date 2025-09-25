@@ -7,4 +7,4 @@ POST /users to create new users
 
 PATCH/users/1 to update users with specific id
 
-DELETE/users/1 to delete user with specified id
+DELETE/users/1 to delete user with specified idww
