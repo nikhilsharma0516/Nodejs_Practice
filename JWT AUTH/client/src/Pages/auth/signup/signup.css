@@ -1,0 +1,36 @@
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem auto;
+    padding: 2rem;
+    max-width: 450px;
+    width: 90%; /* make container responsive */
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Make each label take full width */
+.form-group label {
+    display: block;
+    width: 100%;
+    margin-bottom: 1.2rem; /* spacing between fields */
+}
+
+/* Make label text span appear on its own line */
+.form-group label span {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+/* Make input take full width */
+.form-group input {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    box-sizing: border-box; /* ensures padding doesn’t break width */
+}
